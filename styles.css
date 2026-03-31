@@ -69,31 +69,3 @@ footer {
   margin-top: 40px;
   font-size: 0.9rem;
 }
-/* Same layout, different colors and font */
-body {
-  font-family: "Arial", sans-serif;
-  background-color: #f0f8ff;
-  color: #222;
-}
-
-header {
-  border-bottom: 2px solid #0077cc;
-}
-
-nav ul li a {
-  color: #0077cc;
-}
-
-.intro h1 {
-  color: #004080;
-}
-
-.features ul {
-  margin-left: 40px;
-  color: #0055aa;
-}
-
-footer {
-  border-top: 2px solid #0077cc;
-  color: #004080;
-}
