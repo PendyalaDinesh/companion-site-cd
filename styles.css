@@ -69,3 +69,20 @@ footer {
   margin-top: 40px;
   font-size: 0.9rem;
 }
+/* Preview channel styles */
+body {
+    background-color: #f0f0f0;  /* light gray background for preview */
+    color: #333;
+}
+
+header {
+    background-color: #0077cc;  /* different header color than production */
+}
+
+.hero {
+    background-color: #e6f2ff;  /* subtle blue background for hero section */
+}
+
+footer {
+    background-color: #0077cc;  /* match header for consistency */
+}
